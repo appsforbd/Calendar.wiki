@@ -1,1 +1,1 @@
-Welcome to the Calendar wiki!
+My Calendar - Universal Android Calendar App.
