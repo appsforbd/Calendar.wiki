@@ -1,2 +1,1 @@
-## Main Repository 
-https://github.com/hidroh/calendar
+## Software developed by Ha Duy Trung
